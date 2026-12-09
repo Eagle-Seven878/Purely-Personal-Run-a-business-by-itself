@@ -49,7 +49,6 @@
 - [ ] FIT assessment link: Gilbert adds it himself. Replace every `{FIT link}` in this file
 - [ ] Post times (Facebook)
 - [ ] One real question from your messages for Day 6
-- [ ] Confirm the year: the sprint notes read "January 15" as 2027
 
 ---
 
