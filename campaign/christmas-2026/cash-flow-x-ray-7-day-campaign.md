@@ -6,6 +6,7 @@
 > **The offer:** The Cash Flow X-ray, the first 30 days of The Profit System. ₱48,000.
 > **Two true dates:** 13th month pay is due by December 24. The three Christmas gifts go to owners who start by December 23.
 > **The limit:** 6 places, because six is how many Gilbert can serve well. Doors close January 15, 2027, or when the six are gone.
+> **Channel:** Facebook. Posts on your Facebook, DMs in Messenger. Owners can reply FIT in the comments or in Messenger.
 > Nothing goes out Dec 24 to 26.
 
 ---
@@ -47,7 +48,7 @@
 
 - [ ] FIT assessment link (the letter still has `#`)
 - [ ] Confirm the FIT assessment is a 5 to 10 minute call
-- [ ] Channels and post times
+- [ ] Post times (Facebook)
 - [ ] One real question from your messages for Day 6
 - [ ] Confirm the year: the sprint notes read "January 15" as 2027
 
@@ -83,8 +84,8 @@ Gilbert
 
 | Block | What |
 |-------|------|
-| Morning | Post goes out. Answer every comment within the hour. |
-| After post | Warm signals first: likes, comments, profile views |
+| Morning | Post goes out. Answer every Facebook comment within the hour. |
+| After post | Warm signals first: everyone who reacted, commented or shared. Message them in Messenger. |
 | Midday | Follow-ups due today (day 1, day 3, day 7 rule) |
 | Afternoon | New messages to owners you already know, 25 to 30 a day |
 | Night | Fill the daily log |
@@ -435,7 +436,7 @@ Gilbert
 P.S. One Filipino owner at a time. Six of you, this round.
 ```
 
-### Short reminder (2 hours before your last slot: comment on your own post)
+### Short reminder (2 hours before your last slot: comment on your own Facebook post)
 
 ```
 Last two FIT assessment slots before Christmas: {time} and {time}.
