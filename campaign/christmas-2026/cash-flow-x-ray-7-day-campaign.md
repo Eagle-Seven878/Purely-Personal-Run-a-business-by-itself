@@ -17,7 +17,7 @@
 | Christmas offer agreed in the sprint (Dec 9, `christmas-sprint` project files) | The Cash Flow X-ray, ₱48,000, result, gifts, guarantee, 6 places, Jan 15 close, Dec 23 gift cut-off, "make 2027 the year you read your own books" |
 | `offers/the-profit-system/the-profit-system.md` (PR #5) | The Profit System behind the X-ray, ₱50,000 on day 30 and day 60, ecommerce owner proof, food distributor headline, payroll loan math |
 | `offers/the-profit-system/profit-system-triangle-model.md` (PR #5) | The owners' own Taglish words |
-| Gilbert's voice profile (LinkedIn caption writer skill) | Voice rules and standing proof: ₱500,000 purchase order, 20+ companies' statements a month, the BRO Lending client |
+| Gilbert's voice profile (LinkedIn caption writer skill) | Voice rules and standing proof: ₱500,000 purchase order, 20+ companies' statements a month, the lending client story (no names) |
 | `ai-employee-bootcamp/shared/sell-by-chat-framework.md` | DM rhythm, follow-up timing, booking two times, reminders |
 
 ### The offer, word for word (use it exactly, everywhere)
@@ -38,7 +38,7 @@
 
 - ₱500,000 purchase order from one request for quotation, ₱200,000+ income, none of Gilbert's own capital
 - 20+ companies' financial statements across Gilbert's desk every month as a finance officer
-- A BRO Lending client wanted ₱5 to 10M at 5% a month. Gilbert asked for the financials first, talked them to a lower rate, and they put him on their board
+- A business owner wanted ₱5 to 10M at 5% a month. Gilbert asked for the financials first, the rate came down, and they put him on their board. **In posts: no names, never say the lending business is Gilbert's.**
 - Ecommerce owner: "We thought we needed Php 5M. We only needed Php 3M." ₱2M less borrowed, after one consultation
 - Food distributor: ₱5M less borrowed, after one consultation (the quote is still TODO, so never write one for them)
 - A ₱300,000 payroll loan at 3% costs ₱9,000 in interest, before anything gets fixed
@@ -47,7 +47,6 @@
 
 - [ ] FIT assessment link (the letter still has `#`)
 - [ ] Confirm the FIT assessment is a 5 to 10 minute call
-- [ ] Permission to tell the BRO Lending story and use the ecommerce owner's result in public posts
 - [ ] Channels and post times
 - [ ] One real question from your messages for Day 6
 - [ ] Confirm the year: the sprint notes read "January 15" as 2027
@@ -213,11 +212,11 @@ Is that still the case going into the 13th month?
 ### Post
 
 ```
-A client of my lending business wanted to borrow ₱5 to ₱10 million at 5% a month.
+A business owner wanted to borrow ₱5 to ₱10 million at 5% a month.
 
-Before I said yes, I asked for one thing. The financial statements.
+Before anyone said yes, I asked for one thing. The financial statements.
 
-And so we sat down, and we went line by line, and the number they actually needed was smaller than the number they walked in with. I talked them down to a lower rate. They opened their books to me, and then they invited me onto their board.
+And so we sat down, and we went line by line, and the number they actually needed was smaller than the number they walked in with, and the rate came down with it. They opened their books to me, and then they invited me onto their board.
 
 That's what clarity does to a loan.
 
@@ -239,7 +238,7 @@ Gilbert
 P.S. A ₱300,000 payroll loan at 3% is ₱9,000 in interest. Before anything gets fixed.
 ```
 
-> Check you have permission to tell the BRO Lending story and use the ecommerce owner's result in public. Never add a quote for the food distributor until you have their real words.
+> Gilbert's rule (Dec 9): these stories are OK to use, with no names and no mention that the lending business is his. Never add a quote for the food distributor until you have their real words.
 
 ### DM (Day 1 non-replies, brings something new)
 
