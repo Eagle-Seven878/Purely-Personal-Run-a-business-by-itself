@@ -46,8 +46,7 @@
 
 ### Still TODO before Day 1
 
-- [ ] FIT assessment link (the letter still has `#`)
-- [ ] Confirm the FIT assessment is a 5 to 10 minute call
+- [ ] FIT assessment link: Gilbert adds it himself. Replace every `{FIT link}` in this file
 - [ ] Post times (Facebook)
 - [ ] One real question from your messages for Day 6
 - [ ] Confirm the year: the sprint notes read "January 15" as 2027
@@ -56,7 +55,7 @@
 
 ## The FIT assessment (the fit check call)
 
-**What it is:** free, 5 to 10 minutes (TODO: confirm), no payment. It shows where the cash is tied up, whether they join or not.
+**What it is:** free, 5 to 10 minutes (confirmed by Gilbert, Dec 9), no payment. It shows where the cash is tied up, whether they join or not.
 
 **Booking:** no calendar link first. Two times within 3 business days. "Thursday 10am or Friday 3pm, alin ang mas okay?" Reminder 24 hours before.
 
@@ -74,7 +73,7 @@
 ```
 Hi {first_name}, our FIT assessment is tomorrow at {time}.
 Have last month's bank balance and sales total with you. That's all we need.
-{link}
+{FIT link}
 Gilbert
 ```
 
