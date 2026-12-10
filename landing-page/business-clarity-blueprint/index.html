@@ -127,6 +127,18 @@ footer { padding: 36px 0 56px; color: var(--muted); font-size: .95rem; }
 footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 footer strong { color: var(--cream); font-family: var(--display); }
 
+
+/* Cookie notice */
+.consent { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 50; max-width: 640px; margin-inline: auto;
+  background: var(--cream); color: var(--ink); border-radius: 6px; padding: 18px 20px; box-shadow: 6px 6px 0 var(--gold);
+  display: none; gap: 14px; font-size: .95rem; line-height: 1.5; }
+.consent.show { display: grid; }
+.consent .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.consent button { font: 600 .95rem var(--body); border-radius: 4px; padding: .6rem 1.1rem; cursor: pointer; border: 2px solid var(--ink); }
+.consent .yes { background: var(--ink); color: var(--cream); }
+.consent .no { background: transparent; color: var(--ink); }
+footer button.linklike { background: none; border: 0; color: var(--muted); font: inherit; text-decoration: underline; cursor: pointer; padding: 0; }
+
 @media (max-width: 860px) {
   body { font-size: 17px; }
   .hero .wrap, .calc, .about { grid-template-columns: 1fr; gap: 36px; }
@@ -288,9 +300,18 @@ footer strong { color: var(--cream); font-family: var(--display); }
 <footer>
   <div class="wrap">
     <strong>Know your numbers. Know your business. Know your next move.</strong>
-    <span>Coach Gilbert</span>
+    <span>Coach Gilbert &middot; <button class="linklike" id="cookie-settings" type="button">Cookie settings</button></span>
   </div>
 </footer>
+
+
+<div class="consent" id="consent" role="dialog" aria-label="Cookie notice">
+  <p>This page uses Google Analytics cookies to count visits and see which buttons are clicked. Nothing is tracked unless you accept.</p>
+  <div class="btns">
+    <button class="yes" id="consent-yes" type="button">Accept</button>
+    <button class="no" id="consent-no" type="button">Decline</button>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -323,7 +344,40 @@ footer strong { color: var(--cream); font-family: var(--display); }
   $("calc-form").addEventListener("submit", function (e) { e.preventDefault(); });
   calc();
 
+
+  /* Analytics: loads only after the visitor accepts, and only once GA_ID is a real ID. */
+  var GA_ID = "G-XXXXXXXXXX"; /* replace with your GA4 Measurement ID */
+  var gaReady = false;
+  function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) {} return null; }
+  function loadGA() {
+    if (gaReady || !/^G-[A-Z0-9]{6,}$/.test(GA_ID) || GA_ID === "G-XXXXXXXXXX") return;
+    gaReady = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    var sc = document.createElement("script");
+    sc.async = true; sc.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
+    document.head.appendChild(sc);
+    gtag("js", new Date()); gtag("config", GA_ID);
+  }
+  function track(name, params) { if (gaReady && window.gtag) gtag("event", name, params || {}); }
+  var box = $("consent");
+  function decide(v) { store("cb-consent", v); box.classList.remove("show"); if (v === "yes") loadGA(); }
+  $("consent-yes").addEventListener("click", function () { decide("yes"); });
+  $("consent-no").addEventListener("click", function () { decide("no"); });
+  $("cookie-settings").addEventListener("click", function () { box.classList.add("show"); });
+  var saved = store("cb-consent");
+  if (saved === "yes") loadGA(); else if (saved !== "no") box.classList.add("show");
+
+  Array.prototype.forEach.call(document.querySelectorAll('a[href="#start"]'), function (a) {
+    a.addEventListener("click", function () { track("cta_click", { location: a.textContent.trim() }); });
+  });
+  var calcUsed = false;
+  ["fixed", "price", "variable"].forEach(function (id) {
+    $(id).addEventListener("input", function () { if (!calcUsed) { calcUsed = true; track("calculator_used"); } });
+  });
+
   $("copy").addEventListener("click", function () {
+    track("copy_clarity");
     var s = $("copy-status");
     var fallback = function () { s.textContent = "Type the word CLARITY in a message to Coach Gilbert."; };
     try {
